@@ -4,8 +4,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>stateless-dataos — React State Library with Zero State | DATAOS</title>
-  <meta name="description" content="The React state library that contains no state. Read state directly from the DOM. Zero sync bugs, under 1KB, full TypeScript. Powers multicardz with 1M+ cards.">
-  <meta name="keywords" content="React, state management, DOM, DATAOS, stateless, hooks, TypeScript, zero dependencies, htmx, hypermedia">
+  <meta name="description" content="The React state library with zero state. Read state directly from the DOM using DATAOS (DOM As The Authority On State). Zero sync bugs, under 1KB, full TypeScript.">
+  <meta name="keywords" content="React, state management, DOM, DATAOS, DOM As The Authority On State, stateless, hooks, TypeScript, zero dependencies, htmx, hypermedia">
   <meta name="author" content="Adam Zachary Wasserman">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://stateless.software/">
@@ -32,11 +32,18 @@
     "@context": "https://schema.org",
     "@type": "SoftwareSourceCode",
     "name": "stateless",
-    "description": "The React state library that contains no state. Read state directly from the DOM using DATAOS principles.",
+    "description": "The React state library that contains no state. Read state directly from the DOM using DATAOS (DOM As The Authority On State).",
     "url": "https://stateless.software",
     "codeRepository": "https://github.com/adamzwasserman/stateless",
     "programmingLanguage": ["TypeScript", "JavaScript"],
     "runtimePlatform": "React",
+    "about": {
+      "@type": "DefinedTerm",
+      "@id": "https://dataos.software/#term",
+      "name": "DATAOS",
+      "alternateName": "DOM As The Authority On State",
+      "url": "https://dataos.software/"
+    },
     "author": {
       "@type": "Person",
       "@id": "https://adamzacharywasserman.com/#person",
@@ -45,11 +52,12 @@
       "sameAs": [
         "https://adamzacharywasserman.com",
         "https://orcid.org/0009-0002-8865-6583",
-        "https://github.com/adamzwasserman"
+        "https://github.com/adamzwasserman",
+        "https://www.wikidata.org/wiki/Q140256458"
       ]
     },
     "license": "https://opensource.org/licenses/MIT",
-    "keywords": ["React", "state management", "DOM", "DATAOS", "hooks", "TypeScript"]
+    "keywords": ["React", "state management", "DOM", "DATAOS", "DOM As The Authority On State", "hooks", "TypeScript"]
   }
   </script>
 
@@ -665,10 +673,10 @@ footer {
           <div class="truth-text">
             <p><strong>stateless</strong> refuses to lie.</p>
             <p>There is no second copy.<br>There is no sync.<br>There is only <strong>the DOM</strong>.</p>
-            <p class="truth-finale">You have been writing <a href="https://dataos.software" target="_blank" style="color: #818cf8; text-decoration: underline;">DATAOS</a> apps all along — you just didn't know it yet.</p>
+            <p class="truth-finale">You have been writing <a href="https://dataos.software" target="_blank" style="color: #818cf8; text-decoration: underline;">DATAOS (DOM As The Authority On State)</a> apps all along, you just didn't know it yet.</p>
           </div>
           <div class="truth-links">
-            <p style="margin-top: 2rem; font-size: 0.95rem; color: var(--gray-400);">Learn more: <a href="https://dataos.software" target="_blank" style="color: var(--gray-300);">DATAOS</a> · <a href="https://domx.software" target="_blank" style="color: var(--gray-300);">domx</a> · <a href="https://genx.software" target="_blank" style="color: var(--gray-300);">genX</a> · <a href="https://multicardz.software" target="_blank" style="color: var(--gray-300);">multicardz</a></p>
+            <p style="margin-top: 2rem; font-size: 0.95rem; color: var(--gray-400);">Learn more: <a href="https://dataos.software" target="_blank" style="color: var(--gray-300);">DATAOS (DOM As The Authority On State)</a> · <a href="https://domx.software" target="_blank" style="color: var(--gray-300);">domx</a> · <a href="https://genx.software" target="_blank" style="color: var(--gray-300);">genX</a> · <a href="https://www.multicardz.com" target="_blank" style="color: var(--gray-300);">multicardz</a></p>
           </div>
         </div>
       </div>
@@ -694,13 +702,13 @@ footer {
       <div class="footer-content">
         <div class="footer-brand">
           <div class="logo">stateless</div>
-          <p>Powered by <a href="https://dataos.software">DATAOS</a> and <a href="https://domx.software">domx</a></p>
+          <p>Powered by <a href="https://dataos.software">DATAOS (DOM As The Authority On State)</a> and <a href="https://domx.software">domx</a></p>
         </div>
         <div class="footer-links">
           <a href="https://dataos.software">DATAOS</a>
           <a href="https://domx.software">domx</a>
           <a href="https://github.com/adamzwasserman/stateless">GitHub</a>
-          <a href="https://www.npmjs.com/package/stateless">npm</a>
+          <a href="https://www.npmjs.com/package/stateless-dataos">npm</a>
           <a href="https://twitter.com/adamzwasserman">@adamzwasserman</a>
         </div>
       </div>
