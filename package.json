@@ -1,7 +1,7 @@
 {
   "name": "stateless-dataos",
   "version": "1.0.0",
-  "description": "The React state library with zero state \u2014 pure DATAOS",
+  "description": "The React state library with zero state, implementing DATAOS (DOM As The Authority On State)",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
   "files": [
@@ -20,10 +20,11 @@
     "stateless",
     "dom",
     "dataos",
+    "dom-as-the-authority-on-state",
     "zero-sync",
     "hypermedia"
   ],
-  "author": "Adam Wasserman <adamzwasserman>",
+  "author": "Adam Zachary Wasserman <adamzwasserman> (https://adamzacharywasserman.com)",
   "license": "MIT",
   "homepage": "https://stateless.software",
   "repository": "https://github.com/adamzwasserman/stateless",

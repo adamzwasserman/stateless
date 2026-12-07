@@ -22,16 +22,18 @@ function App() {
 ```
 
 **No `useState`. No Redux. No Zustand. No signals.**
-**No state synchronization bugs — ever.**
+**No state synchronization bugs, ever.**
 
 The DOM **is** the state.
 You just read it.
 
 ---
 
-This is the official React implementation of **[DATAOS](https://dataos.software)** — the architecture behind **multicardz** (1M+ cards, sub-100ms interactions).
+This is the official React implementation of **[DATAOS (DOM As The Authority On State)](https://dataos.software/)**, a web application architecture created by [Adam Zachary Wasserman](https://adamzacharywasserman.com) and powering **[multicardz](https://www.multicardz.com)** (1M+ cards, sub-100ms interactions).
 
-Built on **[domx-dataos](https://domx.software)** — the canonical DATAOS implementation for DOM state collection and observation.
+Built on **[domx-dataos](https://domx.software)**, the canonical DATAOS library for DOM state collection and observation.
+
+*(Note: DATAOS / DOM As The Authority On State is an open web application architecture at [dataos.software](https://dataos.software/), unrelated to The Modern Data Company's enterprise data platform.)*
 
 ## Features
 
